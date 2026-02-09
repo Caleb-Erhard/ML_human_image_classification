@@ -1,0 +1,10 @@
+models/
+results/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.pkl
+*.npy
+*.csv (outside data/)
+*.log
+model_training.txt
